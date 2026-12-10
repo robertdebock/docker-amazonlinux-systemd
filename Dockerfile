@@ -1,4 +1,4 @@
-FROM amazonlinux
+FROM amazonlinux:2023
 
 LABEL maintainer="Robert de Bock <robert@meinit.nl>"
 LABEL build_date="2025-10-15"
